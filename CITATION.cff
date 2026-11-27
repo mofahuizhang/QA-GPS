@@ -8,6 +8,7 @@ authors:
 version: 1.0.0
 date-released: 2026-11-28
 license: CC-BY-NC-ND-4.0
+doi: "10.5281/zenodo.24596034"
 repository-code: "https://gitee.com/mofahuizhang/QA-GPS"
 keywords:
   - 分析框架

@@ -19,5 +19,5 @@
 
 ### 存档
 
-- Zenodo 首发（2026-11-28），DOI 见 README 与 CITATION.cff。
+- Zenodo 首发（2026-11-28），DOI [10.5281/zenodo.24596034](https://doi.org/10.5281/zenodo.24596034)。
 - Gitee 与 GitHub 双端同步，Gitee 为主、GitHub 为镜像。
