@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA-GPS · 图解</title>
+<style>
+  :root{
+    --paper:#FBFAF7;
+    --ink:#22252A;
+    --muted:#5C6270;
+    --line:#D8D3C7;
+    --accent:#3E5C76;
+    --bronze:#8A6F4A;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:56px 28px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:40px}
+  .kicker{font-size:12.5px;letter-spacing:.18em;color:var(--bronze);margin:0 0 10px}
+  h1{
+    font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;
+    font-size:clamp(28px,4vw,40px);
+    line-height:1.3;margin:0 0 12px;font-weight:700;
+  }
+  .lede{margin:0;color:var(--muted);font-size:15px;max-width:760px}
+  .meta{margin-top:18px;font-size:13px;color:var(--muted)}
+  figure{margin:0 0 64px}
+  .fig-head{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+  .fig-no{
+    flex:0 0 auto;font-family:"Noto Serif SC",serif;font-size:14px;font-weight:700;
+    color:var(--bronze);letter-spacing:.08em;
+  }
+  .fig-title{
+    font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;
+    font-size:20px;font-weight:700;margin:0;
+  }
+  .frame{
+    background:#fff;border:1px solid var(--line);border-radius:8px;
+    padding:18px;overflow:hidden;
+  }
+  .frame img{display:block;width:100%;height:auto}
+  figcaption{margin-top:12px;font-size:13.5px;color:var(--muted)}
+  .note{
+    margin-top:56px;padding:22px 24px;border:1px solid var(--line);
+    border-radius:8px;background:#F6F4EE;font-size:14px;color:var(--muted);
+  }
+  .note strong{color:var(--ink)}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  @media (max-width:640px){
+    .wrap{padding:36px 18px 56px}
+    .frame{padding:10px}
+    figure{margin-bottom:48px}
+  }
+  @media print{
+    body{background:#fff}
+    .wrap{max-width:none;padding:0}
+    figure{break-inside:avoid;page-break-inside:avoid}
+    .note{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">QA-GPS · 图解</p>
+    <h1>从主干到结构：四张图读懂 QA-GPS</h1>
+    <p class="lede">四张图依次说明：主干如何运行，全册如何分层，核心件如何相互支撑，以及哪些件可以删、哪些件承重。图为结构示意，定义、约定与边界以正文为准。</p>
+    <p class="meta">邵寿鹏（笔名：魔法徽章）｜2026-11-24</p>
+  </header>
+
+  <figure>
+    <div class="fig-head"><span class="fig-no">图一</span><h2 class="fig-title">三站两段：主干如何运行</h2></div>
+    <div class="frame"><img src="qa-gps-01-三站两段.svg" alt="三站两段示意图：Q 问题、P 象、A 策，两段各自运行 G 调用与 S 采集、C1 约束、O 选项集、C2 抉择。"></div>
+    <figcaption>方向序为 Q→P→A，策条件于象；两段同构，每段各产出一次 O，也各作一次 C2 抉择。</figcaption>
+  </figure>
+
+  <figure>
+    <div class="fig-head"><span class="fig-no">图二</span><h2 class="fig-title">全册结构：七层各归其位</h2></div>
+    <div class="frame"><img src="qa-gps-02-全册结构.svg" alt="全册七层结构：卷首、原本、机制、注、疏、疏议、外录，以及右侧的可退化说明。"></div>
+    <figcaption>原本写「是什么」，机制写「什么话能进来」；注、疏、疏议、外录可删，骨架语义不变。</figcaption>
+  </figure>
+
+  <figure>
+    <div class="fig-head"><span class="fig-no">图三</span><h2 class="fig-title">核心件关系：公设、骨架、判断与回写</h2></div>
+    <div class="frame"><img src="qa-gps-03-核心件.svg" alt="核心件关系图：公设层、骨架层、判断与边界、回写与核算四层。"></div>
+    <figcaption>实线为结构关系，虚线为可选件或回写路径；[H] 可删，核算面不另设状态维。</figcaption>
+  </figure>
+
+  <figure>
+    <div class="fig-head"><span class="fig-no">图四</span><h2 class="fig-title">可退化阶梯：哪些件是承重的</h2></div>
+    <div class="frame"><img src="qa-gps-04-可退化阶梯.svg" alt="可退化阶梯图：逐层删去注疏、机制、定义段、公设与主干，观察语义与结构变化。"></div>
+    <figcaption>删注疏不改骨架；删公设则语义不全；删主干则框架不立。可退化只说明承重关系，不作为删改承重件的理由。</figcaption>
+  </figure>
+
+  <div class="note">
+    <strong>使用说明</strong><br>
+    四张图均为独立 SVG，可与本页一并放入站点，也可单独取用。图中文字为最小标注，便于在窄屏与印刷环境中保持可读；如需改色，直接修改 SVG 内的色值即可。图不承载定义，引用时请以正文为准。
+  </div>
+
+  <footer>QA-GPS · 图解｜邵寿鹏（笔名：魔法徽章）｜2026-11-24</footer>
+</div>
+</body>
+</html>

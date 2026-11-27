@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" role="img" aria-labelledby="t2 d2">
+  <title id="t2">QA-GPS 全册结构</title>
+  <desc id="d2">卷首、原本、机制、注、疏、疏议、外录七层；注、疏、疏议、外录可删而骨架语义不变。</desc>
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8A6F4A"/>
+    </marker>
+    <style>
+      .bg{fill:#FBFAF7}
+      .ink{fill:#22252A}
+      .muted{fill:#5C6270}
+      .band{fill:#FFFFFF;stroke:#C9C3B6;stroke-width:1.3}
+      .tagBox{fill:#F2EFE8}
+      .core{fill:#E6EBF0;stroke:#3E5C76;stroke-width:1.5}
+      .h1{font-size:23px;font-weight:700}
+      .sub{font-size:13.5px}
+      .chap{font-size:14px;font-weight:700}
+      .body{font-size:13.5px}
+      .small{font-size:12px}
+      text{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif}
+    </style>
+  </defs>
+
+  <rect class="bg" width="1100" height="700"/>
+
+  <text class="ink h1" x="48" y="50">全册结构：七层各归其位</text>
+  <text class="muted sub" x="48" y="77">原本写「是什么」；机制写「什么话能进来」；注写读数，疏写展开，疏议写「何以如此」，外录存「未展开」。</text>
+
+  <!-- 七层 -->
+  <g>
+    <rect class="band" x="48" y="100" width="790" height="58" rx="7"/>
+    <rect class="tagBox" x="48" y="100" width="160" height="58" rx="7"/>
+    <text class="chap ink" x="128" y="134" text-anchor="middle">卷首</text>
+    <text class="body ink" x="230" y="134">定位 · 主干一页 · 本册读法</text>
+  </g>
+
+  <g>
+    <rect class="core" x="48" y="168" width="790" height="86" rx="7"/>
+    <rect class="tagBox" x="48" y="168" width="160" height="86" rx="7" fill="#DCE5EC"/>
+    <text class="chap ink" x="128" y="205" text-anchor="middle">第一章 原本</text>
+    <text class="small muted" x="128" y="226" text-anchor="middle">骨架所在</text>
+    <text class="body ink" x="230" y="196">定义段（四步）：原语对 ⇒ 次生原语 ⇒ 概念体系 ⇒ 字典</text>
+    <text class="body ink" x="230" y="219">公设段：A1 约束｜A2 选择｜A3 坐标（＋E0 外部接口前提）</text>
+    <text class="body ink" x="230" y="242">主干段：三站两段（Q→P→A；G／S／C1→O→C2）</text>
+  </g>
+
+  <g>
+    <rect class="band" x="48" y="264" width="790" height="58" rx="7"/>
+    <rect class="tagBox" x="48" y="264" width="160" height="58" rx="7"/>
+    <text class="chap ink" x="128" y="298" text-anchor="middle">第二章 机制</text>
+    <text class="body ink" x="230" y="291">文档约定｜归层约定｜可退化｜未决机制</text>
+    <text class="small muted" x="230" y="311">管「什么话可以进来说」，不占原本层</text>
+  </g>
+
+  <g>
+    <rect class="band" x="48" y="332" width="790" height="58" rx="7"/>
+    <rect class="tagBox" x="48" y="332" width="160" height="58" rx="7"/>
+    <text class="chap ink" x="128" y="366" text-anchor="middle">第三章 注</text>
+    <text class="body ink" x="230" y="359">七卷挂件：张弛｜价值｜人机｜担责｜审计核验裁决｜域卷｜复杂性与同构</text>
+    <text class="small muted" x="230" y="379">挂在节点上作读数与配置，不并进链里</text>
+  </g>
+
+  <g>
+    <rect class="band" x="48" y="400" width="790" height="58" rx="7"/>
+    <rect class="tagBox" x="48" y="400" width="160" height="58" rx="7"/>
+    <text class="chap ink" x="128" y="434" text-anchor="middle">第四章 疏</text>
+    <text class="body ink" x="230" y="427">四例展开：门控与担责｜审计核验裁决｜AI 候选质检｜刑事定罪量刑</text>
+    <text class="small muted" x="230" y="447">示例卷，不作框架内容，不回流骨架</text>
+  </g>
+
+  <g>
+    <rect class="band" x="48" y="468" width="790" height="58" rx="7"/>
+    <rect class="tagBox" x="48" y="468" width="160" height="58" rx="7"/>
+    <text class="chap ink" x="128" y="502" text-anchor="middle">第五章 疏议</text>
+    <text class="body ink" x="230" y="495">谋断源流｜推证与担保（直连锚 · 接底表 · 概念归属）</text>
+    <text class="small muted" x="230" y="515">引定理不重证；借律四栏制</text>
+  </g>
+
+  <g>
+    <rect class="band" x="48" y="536" width="790" height="58" rx="7"/>
+    <rect class="tagBox" x="48" y="536" width="160" height="58" rx="7"/>
+    <text class="chap ink" x="128" y="570" text-anchor="middle">第六章 外录</text>
+    <text class="body ink" x="230" y="563">未展开的存量节：规格、细则、协议、运行时序</text>
+    <text class="small muted" x="230" y="583">保留接口，不充作正文</text>
+  </g>
+
+  <!-- 右侧可退化说明 -->
+  <line x1="862" y1="180" x2="862" y2="586" stroke="#8A6F4A" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <line x1="862" y1="361" x2="884" y2="361" stroke="#8A6F4A" stroke-width="1.4" marker-end="url(#arrow2)" transform="rotate(180 873 361)"/>
+
+  <rect x="884" y="300" width="184" height="122" rx="8" fill="#F7F1E6" stroke="#C8B79A" stroke-width="1"/>
+  <text class="small ink" x="900" y="326">可删而不改骨架：</text>
+  <text class="small ink" x="900" y="348">第三章 注</text>
+  <text class="small ink" x="900" y="368">第四章 疏</text>
+  <text class="small ink" x="900" y="388">第五章 疏议</text>
+  <text class="small ink" x="900" y="408">第六章 外录</text>
+
+  <rect x="884" y="446" width="184" height="140" rx="8" fill="#F7F1E6" stroke="#C8B79A" stroke-width="1"/>
+  <text class="small ink" x="900" y="472">承重件：</text>
+  <text class="small ink" x="900" y="494">A1 约束</text>
+  <text class="small ink" x="900" y="514">A2 选择</text>
+  <text class="small ink" x="900" y="534">A3 坐标</text>
+  <text class="small ink" x="900" y="554">三站两段</text>
+  <text class="small muted" x="900" y="576">不以「可退化」为由删改</text>
+
+  <text class="small muted" x="48" y="640">各卷自足成篇；跨卷引用只给卷名与节号。图为结构示意，不代替正文定义。</text>
+</svg>

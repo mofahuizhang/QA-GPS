@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "问题的分析研判与谋断过程框架（QA-GPS 全一册，公理-注疏体）"
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: "邵"
+    given-names: "寿鹏"
+    alias: "魔法徽章 / mofahuizhang"
+version: 1.0.0
+date-released: 2026-11-28
+license: CC-BY-NC-ND-4.0
+repository-code: "https://gitee.com/mofahuizhang/QA-GPS"
+keywords:
+  - 分析框架
+  - 决策过程
+  - 过程理性
+  - 约束机制
+  - 公理-注疏体
+  - 可行集
+  - 满意原则
+  - QA-GPS

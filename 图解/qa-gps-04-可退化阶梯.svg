@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" role="img" aria-labelledby="t4 d4">
+  <title id="t4">可退化阶梯</title>
+  <desc id="d4">从全册逐层删除注疏、律、定义段、公设与主干，观察语义与结构的变化；承重边界在公设与主干之间。</desc>
+  <defs>
+    <marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8A6F4A"/>
+    </marker>
+    <style>
+      .bg{fill:#FBFAF7}
+      .ink{fill:#22252A}
+      .muted{fill:#5C6270}
+      .h1{font-size:23px;font-weight:700}
+      .sub{font-size:13.5px}
+      .rowLabel{font-size:13.5px;font-weight:700}
+      .res{font-size:13px}
+      .small{font-size:11.5px}
+      .head{font-size:12px;fill:#5C6270;font-weight:700}
+      text{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif}
+    </style>
+  </defs>
+
+  <rect class="bg" width="1100" height="640"/>
+
+  <text class="ink h1" x="48" y="48">可退化阶梯：哪些件是承重的</text>
+  <text class="muted sub" x="48" y="75">从上往下逐层删减，观察语义与结构的变化。可退化只说明承重关系，不作为删改承重件的理由。</text>
+
+  <text class="head" x="48" y="112">删去的层</text>
+  <text class="head" x="250" y="112">剩余结构</text>
+  <text class="head" x="790" y="112">退化结果</text>
+
+  <!-- L0 -->
+  <text class="rowLabel ink" x="48" y="148">基线</text>
+  <rect x="250" y="128" width="500" height="40" rx="6" fill="#DCE5EC" stroke="#3E5C76" stroke-width="1.2"/>
+  <text class="res ink" x="270" y="153">全册：骨架 ＋ 定义段 ＋ 机制 ＋ 注疏疏议外录</text>
+  <text class="res muted" x="790" y="153">结构完整</text>
+
+  <!-- L1 -->
+  <text class="rowLabel ink" x="48" y="226">注 ／ 疏 ／ 疏议 ／ 外录</text>
+  <rect x="250" y="206" width="420" height="40" rx="6" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="1.2"/>
+  <text class="res ink" x="270" y="231">骨架 ＋ 定义段 ＋ 机制</text>
+  <text class="res muted" x="790" y="231">骨架语义零变化</text>
+
+  <!-- L2 -->
+  <text class="rowLabel ink" x="48" y="304">机制层重排</text>
+  <rect x="250" y="284" width="340" height="40" rx="6" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="1.2"/>
+  <text class="res ink" x="270" y="309">骨架 ＋ 定义段</text>
+  <text class="res muted" x="790" y="309">约定语义不变，治理条款回到注疏</text>
+
+  <!-- L3 -->
+  <text class="rowLabel ink" x="48" y="382">定义段加厚</text>
+  <rect x="250" y="362" width="260" height="40" rx="6" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="1.2"/>
+  <text class="res ink" x="270" y="387">骨架（三站两段 ＋ 公设）</text>
+  <text class="res muted" x="790" y="387">只留骨架读法</text>
+
+  <!-- L4 -->
+  <text class="rowLabel ink" x="48" y="460">公设 A1–A3</text>
+  <rect x="250" y="440" width="180" height="40" rx="6" fill="#F7F1E6" stroke="#C8B79A" stroke-width="1.2"/>
+  <text class="res ink" x="270" y="465">三站两段</text>
+  <text class="res muted" x="790" y="465">无约束描述的选择流程：语义不完整，结构不崩</text>
+
+  <!-- L5 -->
+  <text class="rowLabel ink" x="48" y="538">三站两段</text>
+  <rect x="250" y="518" width="60" height="40" rx="6" fill="#EFE6DC" stroke="#B08F62" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text class="res ink" x="270" y="543">—</text>
+  <text class="res muted" x="790" y="543">不成框架</text>
+
+  <!-- 承重边界 -->
+  <line x1="48" y1="502" x2="1032" y2="502" stroke="#8A6F4A" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text class="small" x="48" y="494" fill="#8A6F4A">承重边界：再往下一步，框架不立</text>
+
+  <!-- 退化方向 -->
+  <line x1="109" y1="170" x2="109" y2="536" stroke="#8A8F98" stroke-width="1.4" marker-end="url(#a4)"/>
+  <text class="small muted" x="118" y="360" transform="rotate(90 118 360)">退化方向</text>
+
+  <text class="small muted" x="48" y="596">承重件：A1 约束、A2 选择、A3 坐标、三站两段。删注疏不改骨架；删公设则语义不全；删主干则框架不立。</text>
+</svg>
